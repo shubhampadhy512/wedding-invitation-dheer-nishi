@@ -19,5 +19,4 @@ function Invite() {
       L(7, "msg", "Beloved son of"),
       P(8, PARENTS_GROOM)));
 }
-
 export default Invite;
